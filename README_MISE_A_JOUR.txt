@@ -1,1 +1,1 @@
-Mon Temps V12 : gris pour les jours non travailles et vert pour les CP. Les jours feries restent roses. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V13 : couleur bleue pour les jours de teletravail enregistres. Gris pour repos, vert pour CP, rose pour jours feries. Remplacer index.html et sw.js sur GitHub Pages.
