@@ -1,1 +1,1 @@
-Mon Temps V19 : confirmation de suppression simplifiee. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V20 : accord automatique singulier/pluriel du message de confirmation de suppression. Remplacer index.html et sw.js sur GitHub Pages.
