@@ -1,1 +1,1 @@
-Mon Temps V15 : carte journaliere du calendrier amelioree, crayon pour modifier chaque pointage. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V16 : CP sur une journee ou une plage de dates, exclusion des jours non travailles et des jours deja renseignes. Remplacer index.html et sw.js sur GitHub Pages.
