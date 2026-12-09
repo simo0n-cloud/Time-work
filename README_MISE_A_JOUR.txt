@@ -1,3 +1,1 @@
-Mon Temps V8 : calendrier + avec CP et Télétravail conditionnel.
-Décompresser puis remplacer index.html et sw.js sur GitHub.
-Les données restent locales sur le même navigateur et la même adresse.
+Mon Temps V9 : Calendrier > + > Pointage, CP, Télétravail conditionnel. Décompressez et remplacez index.html et sw.js sur GitHub Pages. Les données locales sont conservées sur la même origine.
