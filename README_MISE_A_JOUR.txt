@@ -1,1 +1,1 @@
-Mon Temps V18 : Calendrier > + > Supprimer des journees, avec dates de debut et de fin, confirmation obligatoire. Supprime tous les types de donnees sur la periode. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V19 : confirmation de suppression simplifiee. Remplacer index.html et sw.js sur GitHub Pages.
