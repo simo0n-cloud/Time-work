@@ -1,1 +1,1 @@
-Mon Temps V11 : Calendrier > + > Pointage permet de modifier les pointages de la journee selectionnee. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V12 : gris pour les jours non travailles et vert pour les CP. Les jours feries restent roses. Remplacer index.html et sw.js sur GitHub Pages.
