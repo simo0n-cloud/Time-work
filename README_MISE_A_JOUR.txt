@@ -1,1 +1,1 @@
-Mon Temps V13 : couleur bleue pour les jours de teletravail enregistres. Gris pour repos, vert pour CP, rose pour jours feries. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V15 : carte journaliere du calendrier amelioree, crayon pour modifier chaque pointage. Remplacer index.html et sw.js sur GitHub Pages.
