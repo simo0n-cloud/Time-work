@@ -1,1 +1,1 @@
-Mon Temps V16 : CP sur une journee ou une plage de dates, exclusion des jours non travailles et des jours deja renseignes. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V17 : CP avec dates de debut et de fin uniquement, sans encadre de previsualisation. Les jours non travailles et deja renseignes sont ignores. Remplacer index.html et sw.js sur GitHub Pages.
