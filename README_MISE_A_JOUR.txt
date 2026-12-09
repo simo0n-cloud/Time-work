@@ -1,1 +1,1 @@
-Mon Temps V20 : accord automatique singulier/pluriel du message de confirmation de suppression. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V21 : pour CP et Suppression des journees, si Date de debut devient posterieure a Date de fin, Date de fin est automatiquement alignee. Remplacer index.html et sw.js sur GitHub Pages.
