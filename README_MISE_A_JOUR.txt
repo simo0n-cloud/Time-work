@@ -1,1 +1,1 @@
-Mon Temps V17 : CP avec dates de debut et de fin uniquement, sans encadre de previsualisation. Les jours non travailles et deja renseignes sont ignores. Remplacer index.html et sw.js sur GitHub Pages.
+Mon Temps V18 : Calendrier > + > Supprimer des journees, avec dates de debut et de fin, confirmation obligatoire. Supprime tous les types de donnees sur la periode. Remplacer index.html et sw.js sur GitHub Pages.
